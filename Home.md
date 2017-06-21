@@ -1,1 +1,1 @@
-![Log in](http://serveris.hol.es/pics/1.png)![Sign up](http://serveris.hol.es/pics/2.png)
+wiki
